@@ -1,0 +1,28 @@
+// Fonts
+@import url('https://fonts.bunny.net/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+
+.fixed-img {
+    height: 200px;
+    object-fit: cover; // mantiene le proporzioni tagliando l’eccesso
+};
+
+.show-img{
+    max-height: 400px;
+    object-fit: cover;
+}
+
+
+.bg-nav{
+    background-color: rgb(93, 173, 243);
+}
+
+.bg-app{
+    background-color: rgb(237, 247, 248);
+}
