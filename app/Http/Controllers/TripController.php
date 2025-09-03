@@ -21,7 +21,7 @@ class TripController extends Controller
                     ->flatMap->activities
                     ->first(fn($a) => $a->image);
 
-                // Se c'è un'immagine, costruisci l'URL pubblico
+                // Se c'è un'immagine, costruisco l'URL pubblico
                 $trip->image = $firstActivity ? asset('storage/' . $firstActivity->image) : null;
 
                 return $trip;

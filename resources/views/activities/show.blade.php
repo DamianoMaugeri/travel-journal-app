@@ -52,7 +52,7 @@
         @method('DELETE')
         <button class="btn btn-outline-danger" onclick="return confirm('Sei sicuro di voler eliminare questa activity?')">Elimina</button>
     </form>
-    <a href="{{ route('trips.stages.show', [$trip, $stage]) }}" class="btn btn-outline-secondary">← Torna alla Stage</a> </div>
+    <a href="{{ route('trips.stages.show', [$trip, $stage]) }}" class="btn btn-outline-secondary">← Torna al giorno {{$stage->day}}</a> </div>
     </div>
 
 

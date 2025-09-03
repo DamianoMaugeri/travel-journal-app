@@ -12,7 +12,7 @@
     <div class="col-6">
             
     <a href="{{ route('trips.stages.activities.create', [$trip, $stage]) }}" class="btn btn-outline-success">
-        + Aggiungi Activity
+        + Aggiungi un' attività
     </a>
 
         <a href="{{ route('trips.show', $trip) }}" class="btn btn-outline-secondary">
